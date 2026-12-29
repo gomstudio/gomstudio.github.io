@@ -79,6 +79,13 @@ footer{padding-block:20px;font-size:15px;color:var(--soft)}
 @media(max-width:860px){.work{grid-template-columns:minmax(0,1fr)}.pics,.do,.more{grid-template-columns:repeat(2,minmax(0,1fr))}.pics .ba{aspect-ratio:1}.end .in{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.hero>div:first-child{padding-block:28px}.hero .ba{aspect-ratio:1;min-height:0}.do,.more{grid-template-columns:minmax(0,1fr)}nav{gap:16px;order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#services .do{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:36px}
+.mk{margin:28px 0 0}
+.mk div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;padding:14px 0;border-top:1px solid var(--line)}
+.mk dt{font-weight:700}
+.mk dd{margin:0;color:var(--soft)}
+@media(max-width:860px){#services .do{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){#services .do{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -143,7 +150,14 @@ footer{padding-block:20px;font-size:15px;color:var(--soft)}
     <div><h3 data-es="Mejorar una tienda">Improve a store</h3><p data-es="Una portada más clara, mejores fichas de producto y un diseño que funcione bien en el móvil.">A clearer home page, better product pages and a layout that works on phones.</p></div>
     <div><h3 data-es="Crear imágenes de producto">Create product images</h3><p data-es="Fondo blanco limpio y escenas de ambiente creadas con IA a partir de las imágenes que tengas.">Clean white backgrounds and lifestyle scenes made with AI from the images you have.</p></div>
     <div><h3 data-es="Escribir y traducir">Write and translate</h3><p data-es="Descripciones de producto y tiendas en varios idiomas.">Product descriptions, and stores set up in several languages.</p></div>
+    <div><h3 data-es="Vender en marketplaces">Sell on marketplaces</h3><p data-es="Me das un par de imágenes, una descripción básica, SKU, precios y stock, y yo preparo las fichas completas.">You give me a couple of images, a basic description, SKUs, prices and stock, and I prepare the complete listings.</p></div>
+    <div><h3 data-es="Crear vídeos de producto">Create product videos</h3><p data-es="Vídeos cortos creados con IA para tiendas y redes sociales.">Short videos made with AI for stores and social media.</p></div>
   </div>
+  <h2 class="sub" data-es="Marketplaces con los que he trabajado">Marketplaces I have worked with</h2>
+  <dl class="mk">
+    <div><dt data-es="Directamente">Directly</dt><dd>Amazon Seller Central, Miravia, Temu</dd></div>
+    <div><dt data-es="A través de Mirakl">Through Mirakl</dt><dd>Carrefour, Decathlon, Leroy Merlin, Worten, Brico Depôt, Conforama, Maisons du Monde</dd></div>
+  </dl>
 </div></section>
 
 <section class="end" id="contact"><div class="in">

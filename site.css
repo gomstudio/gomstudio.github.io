@@ -117,3 +117,21 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--link);
 .cta a:not(.btn){font-weight:700;line-height:44px}
 @media(max-width:365px){.brand{font-size:15px}.opts{gap:4px}header .in{gap:0 4px}}
 @media(min-width:861px) and (max-width:1120px){header .in{column-gap:14px}.brand{font-size:17px}nav{gap:14px}nav a{font-size:16px}.opts{gap:4px}}
+.ask .in{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(32px,5vw,88px);align-items:center}
+.who{display:grid;gap:20px}
+.who .me{width:150px}
+.plain{color:#fff;font-weight:700;overflow-wrap:anywhere}
+.ask form{display:grid;gap:18px;padding:clamp(20px,3vw,36px);background:var(--bg);color:var(--ink);border-radius:6px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:end}
+.ask label{display:block;margin-bottom:6px;font-size:16px;font-weight:700}
+.ask input,.ask select,.ask textarea{display:block;width:100%;min-height:48px;padding:10px 12px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px}
+.ask textarea{resize:vertical}
+.ask .btn{border:0;font:inherit;font-weight:700;min-height:48px;justify-self:start;cursor:pointer}
+.ask .btn:disabled{opacity:.6;cursor:default}
+.ask .trap{display:none}
+.ask .say{font-size:17px;font-weight:700}
+.ask .say:empty{display:none}
+.ask .fine{font-size:15px;color:var(--soft);max-width:none}
+.ask .plain:focus-visible{outline-color:#fff}
+@media(max-width:860px){.ask .in{grid-template-columns:minmax(0,1fr)}.ask .in>div{grid-column:auto}.ask .me{width:120px;grid-row:auto}}
+@media(max-width:620px){.pair{grid-template-columns:minmax(0,1fr)}}

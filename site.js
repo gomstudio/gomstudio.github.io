@@ -70,4 +70,27 @@
   for (const b of document.querySelectorAll('.lang button')) b.addEventListener('click', () => {
     if (!b.offsetParent) b.parentElement.querySelector('[aria-pressed=false]').focus();
   });
+
+  // The contact form sends without leaving the page. If it fails, the text stays and the email is offered.
+  const ask = document.getElementById('ask');
+  const say = document.getElementById('say');
+  const said = {
+    wait: { en: 'Sending…', es: 'Enviando…' },
+    done: { en: 'Message sent. Thank you, I will reply by email.', es: 'Mensaje enviado. Gracias, te responderé por correo.' },
+    fail: { en: 'The message could not be sent. Please write to me at gonzaloortizmingorance@gmail.com', es: 'No se ha podido enviar. Escríbeme a gonzaloortizmingorance@gmail.com' }
+  };
+  const tell = key => { say.textContent = said[key][root.lang === 'es' ? 'es' : 'en']; };
+  ask.addEventListener('submit', async e => {
+    e.preventDefault();
+    const send = ask.querySelector('button');
+    send.disabled = true;
+    tell('wait');
+    try {
+      const r = await fetch(ask.action, { method: 'POST', body: new FormData(ask), headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error(r.status);
+      ask.reset();
+      tell('done');
+    } catch { tell('fail'); }
+    send.disabled = false;
+  });
 }

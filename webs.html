@@ -72,10 +72,28 @@
   </div>
 </div></section>
 
-<section class="end" id="contact"><div class="in">
-  <img class="me" src="img/gonzalo.jpg" alt="Portrait of Gonzalo Ortiz" data-es-alt="Retrato de Gonzalo Ortiz" width="640" height="800" loading="lazy">
-  <h2 data-es="Cuéntame qué necesita tu negocio">Tell me what your business needs</h2>
-  <div><p data-es="Escríbeme y te propongo cómo hacerlo, con un precio y un plazo claros. Soy Gonzalo Ortiz, trabajo en remoto desde Madrid y soy freelance desde 2020.">Write to me and I will propose how to do it, with a clear price and timeline. I'm Gonzalo Ortiz, I work remotely from Madrid and have been freelancing since 2020.</p><a class="mail" href="mailto:gonzaloortizmingorance@gmail.com">gonzaloortizmingorance@gmail.com</a></div>
+<section class="end ask" id="contact"><div class="in">
+  <div class="who">
+    <img class="me" src="img/gonzalo.jpg" alt="Portrait of Gonzalo Ortiz" data-es-alt="Retrato de Gonzalo Ortiz" width="640" height="800" loading="lazy">
+    <h2 data-es="Cuéntame qué necesita tu negocio">Tell me what your business needs</h2>
+    <p data-es="Rellena el formulario y te propongo cómo hacerlo, con un precio claro y un plazo concreto. Soy Gonzalo Ortiz, trabajo en remoto desde Madrid y soy freelance desde 2020.">Fill in the form and I will propose how to do it, with a clear price and timeline. I'm Gonzalo Ortiz, I work remotely from Madrid and have been freelancing since 2020.</p>
+    <p><span data-es="Si lo prefieres, escríbeme a">If you prefer, write to me at</span> <a class="plain" href="mailto:gonzaloortizmingorance@gmail.com">gonzaloortizmingorance@gmail.com</a></p>
+  </div>
+  <form id="ask" action="https://formspree.io/f/xzegwplb" method="post">
+    <div class="pair">
+      <div><label for="f-name" data-es="Nombre">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="100" required></div>
+      <div><label for="f-email" data-es="Correo">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+    </div>
+    <div class="pair">
+      <div><label for="f-need" data-es="Qué necesitas">What you need</label><select id="f-need" name="service" required><option value="" data-es="Elige una opción">Choose an option</option><option data-es="Crear una tienda o web">Build a store or website</option><option data-es="Mejorar la que ya tengo">Improve the one I have</option><option data-es="Imágenes o vídeos de producto">Product images or videos</option><option data-es="Amazon y otros marketplaces">Amazon and other marketplaces</option><option data-es="Asistente con IA">AI assistant</option><option data-es="Otra cosa">Something else</option></select></div>
+      <div><label for="f-budget" data-es="Presupuesto aproximado (opcional)">Approximate budget (optional)</label><select id="f-budget" name="budget"><option data-es="Aún no lo sé">I don't know yet</option><option data-es="Menos de 500 €">Less than €500</option><option data-es="De 500 a 1.500 €">€500 to €1,500</option><option data-es="De 1.500 a 3.000 €">€1,500 to €3,000</option><option data-es="Más de 3.000 €">More than €3,000</option></select></div>
+    </div>
+    <div><label for="f-text" data-es="Cuéntame tu proyecto">Tell me about your project</label><textarea id="f-text" name="message" rows="5" maxlength="3000" required></textarea></div>
+    <input class="trap" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" data-es="Enviar">Send</button>
+    <p class="say" id="say" role="status"></p>
+    <p class="fine" data-es="Usaré tus datos solo para responderte. El envío pasa por Formspree, el servicio que me hace llegar el mensaje. Puedes pedirme que los borre cuando quieras.">I will only use your details to reply to you. The message goes through Formspree, the service that delivers it to me. You can ask me to delete them at any time.</p>
+  </form>
 </div></section>
 </main>
 <footer><div class="in" data-es="Gonzalo OM Studio es la marca de Gonzalo Ortiz, diseñador de tiendas online en Madrid">Gonzalo OM Studio is the brand of Gonzalo Ortiz, online store designer in Madrid</div></footer>

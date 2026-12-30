@@ -113,3 +113,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--link);
 .more.four{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:1000px){.more.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.more.four{grid-template-columns:minmax(0,1fr)}}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.cta a:not(.btn){font-weight:700;line-height:44px}
+@media(max-width:365px){.brand{font-size:15px}.opts{gap:4px}header .in{gap:0 4px}}
+@media(min-width:861px) and (max-width:1120px){header .in{column-gap:14px}.brand{font-size:17px}nav{gap:14px}nav a{font-size:16px}.opts{gap:4px}}
